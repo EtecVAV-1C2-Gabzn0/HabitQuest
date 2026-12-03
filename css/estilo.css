@@ -1,0 +1,66 @@
+
+:root { --roxo:#5b3fd1; --roxo-esc:#4630a8; --fundo:#f4f2fb; --texto:#23203a; --borda:#d9d4ee; --verde:#2e9e5b; --vermelho:#c0392b; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: system-ui, Arial, sans-serif; background:var(--fundo); color:var(--texto); line-height:1.5; }
+a { color:var(--roxo); }
+h1 { font-size:1.4rem; margin:0 0 .75rem; } h2 { font-size:1.2rem; margin:0 0 .75rem; }
+h1 small { font-weight:normal; font-size:.9rem; color:#6b6788; }
+
+.topo { background:var(--roxo); color:#fff; padding:.6rem 1rem; display:flex; flex-wrap:wrap; gap:.5rem 1.25rem; align-items:center; justify-content:space-between; }
+.topo a { color:#fff; text-decoration:none; }
+.logo { font-weight:700; font-size:1.2rem; }
+.topo nav { display:flex; flex-wrap:wrap; gap:.25rem 1rem; font-size:.95rem; }
+.topo nav a:hover { text-decoration:underline; }
+
+.container { max-width:900px; margin:1rem auto; padding:0 1rem; }
+.card { background:#fff; border:1px solid var(--borda); border-radius:10px; padding:1.1rem; margin-bottom:1rem; }
+.card-estreito { max-width:460px; margin-left:auto; margin-right:auto; }
+.cabecalho-pagina { display:flex; flex-wrap:wrap; gap:.5rem; align-items:center; justify-content:space-between; margin-bottom:.5rem; }
+
+form label { display:block; margin-bottom:.8rem; font-weight:600; }
+input[type=text], input[type=email], input[type=password], input[type=number], select {
+  display:block; width:100%; margin-top:.25rem; padding:.55rem .6rem; border:1px solid var(--borda); border-radius:6px; font:inherit; }
+input:focus, select:focus { outline:2px solid var(--roxo); }
+.invalido { border-color:var(--vermelho) !important; }
+.msg-erro { color:var(--vermelho); font-size:.85rem; font-weight:normal; display:block; margin-top:.2rem; }
+fieldset { border:1px solid var(--borda); border-radius:6px; margin:0 0 1rem; padding:.6rem; }
+.dias { display:flex; flex-wrap:wrap; gap:.4rem .9rem; }
+label.dia { margin:0; font-weight:normal; }
+.acoes-form { display:flex; gap:.5rem; flex-wrap:wrap; }
+
+.btn { display:inline-block; background:var(--roxo); color:#fff; border:0; border-radius:6px; padding:.55rem 1rem; font:inherit; cursor:pointer; text-decoration:none; }
+.btn:hover { background:var(--roxo-esc); }
+.btn[disabled] { opacity:.45; cursor:not-allowed; }
+.btn-claro { background:#e8e4f8; color:var(--roxo-esc); } .btn-claro:hover { background:#d9d3f2; }
+.btn-perigo { background:var(--vermelho); } .btn-perigo:hover { background:#992d22; }
+.btn-pequeno { padding:.3rem .7rem; font-size:.85rem; }
+
+.alerta { padding:.6rem .8rem; border-radius:6px; margin-bottom:.8rem; }
+.alerta-sucesso { background:#e3f6ea; color:#1d6b3e; } .alerta-erro { background:#fbe5e2; color:#8e2a20; } .alerta-info { background:#e6eefb; color:#1f4a8a; }
+
+.barra { background:#e8e4f8; border-radius:99px; height:14px; overflow:hidden; }
+.barra-preenchida { background:linear-gradient(90deg,#7b5cf0,var(--verde)); height:100%; transition:width .4s; }
+.linha-status { display:flex; flex-wrap:wrap; gap:.25rem 1.25rem; justify-content:space-between; margin-bottom:.5rem; }
+
+.lista { list-style:none; margin:0; padding:0; }
+.lista li { display:flex; flex-wrap:wrap; gap:.5rem; align-items:center; justify-content:space-between; padding:.6rem 0; border-bottom:1px solid var(--borda); }
+.lista li:last-child { border-bottom:0; }
+.lista li form { display:flex; flex-wrap:wrap; gap:.5rem 1rem; align-items:center; flex:1; justify-content:space-between; }
+.lista li .acoes form { flex:none; }
+.lista li.feito .check span { text-decoration:line-through; color:#8a86a3; }
+label.check { display:flex; gap:.5rem; align-items:center; margin:0; font-weight:600; cursor:pointer; }
+label.check input { width:1.2rem; height:1.2rem; }
+
+.acoes { display:flex; gap:.4rem; flex-wrap:wrap; align-items:center; }
+.acoes form { display:inline; margin:0; }
+.tabela-rolagem { overflow-x:auto; }
+table { width:100%; border-collapse:collapse; }
+th, td { text-align:left; padding:.5rem; border-bottom:1px solid var(--borda); white-space:nowrap; }
+
+.medalhas { display:grid; grid-template-columns:repeat(auto-fill,minmax(180px,1fr)); gap:.75rem; }
+.medalha { display:flex; flex-direction:column; align-items:center; text-align:center; gap:.2rem; padding:.9rem; border:1px solid var(--borda); border-radius:10px; }
+.medalha .icone { font-size:2.2rem; }
+.medalha.bloqueada { filter:grayscale(1); opacity:.5; }
+.medalha.conquistada { background:#fff8dc; border-color:#e5c04b; }
+
+@media (max-width:600px) { .container { margin:.5rem auto; } .topo nav { font-size:.9rem; } }
